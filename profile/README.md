@@ -1,4 +1,4 @@
-# 🌧️ SenAlert
+#  SenAlert
 
 ### Une plateforme citoyenne de signalement des problèmes d'assainissement au Sénégal
 
