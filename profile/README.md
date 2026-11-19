@@ -83,4 +83,4 @@ Projet réalisé dans le cadre de l'examen DevOps de la Licence 3 Big Data au Da
 
 ---
 
-\<p align="center">   \<strong>SenAlert — Signaler aujourd'hui pour prévenir les inondations de demain.\</strong> \</p>
+**SenAlert — Signaler aujourd'hui pour prévenir les inondations de demain.**
