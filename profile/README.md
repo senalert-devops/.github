@@ -75,11 +75,11 @@ Projet réalisé dans le cadre de l'examen DevOps de la Licence 3 Big Data au Da
 **Membres de l'équipe :**
 
 - Sira Dia
-- Mounir
-- Shannysse
-- Samba
-- Saliou
-- Erica
+- Mounir Diouf
+- Shannysse Gnahoui
+- Samba Traoré
+- Saliou Thiam
+- Erica Gbedeko
 
 ---
 
