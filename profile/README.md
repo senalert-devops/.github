@@ -72,15 +72,4 @@ Les modifications du frontend ou du backend déclenchent le processus de publica
 
 Projet réalisé dans le cadre de l'examen DevOps de la Licence 3 Big Data au Dakar Institute of Technology (DIT), année universitaire 2026–2027.
 
-**Membres de l'équipe :**
-
-- Sira Dia
-- Mounir Diouf
-- Shannysse Gnahoui
-- Samba Traoré
-- Saliou Thiam
-- Erica Gbedeko
-
----
-
 **SenAlert — Signaler aujourd'hui pour prévenir les inondations de demain.**
